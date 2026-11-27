@@ -35,7 +35,7 @@ The endpoint takes student data in the body (JSON):
 
 {
   "fullName": "Ebrahim Muhye Seid",
-  "email": "ebrahim@example.com",
+  "email": "ebrahimmuhye 23@example.com",
   "course": "Fullstack Web app Development"
 }
 
